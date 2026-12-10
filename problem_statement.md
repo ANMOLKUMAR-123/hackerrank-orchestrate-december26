@@ -47,10 +47,12 @@ The release pack will give you all case inputs at kickoff, with **50 worked samp
 | [`sample_marketing_requests.csv`](dataset/sample_marketing_requests.csv) | Worked cases showing how the evidence leads to the output |
 | [`benchmark_requests.csv`](dataset/benchmark_requests.csv) | Development pilot linked to the current ad catalog |
 | [`output.csv`](dataset/output.csv) | Submission header |
-| [Campaign briefs](dataset/archive/campaign_briefs/) | Campaign goal, target audience, qualifying outcome, budget and deadline |
+| [Campaign briefs](dataset/campaign_briefs/) | Campaign goal, target audience, qualifying outcome, budget and deadline |
 | [`campaign_controls.sqlite`](dataset/archive/campaign_controls.sqlite) | Remaining case budget, deadline, secondary metric limits and any fulfillment or ad spend limits |
 | [`creative_versions.sqlite`](dataset/archive/creative_versions.sqlite) | Variant IDs, format, copy, offer, call to action and any media reference |
-| [`ads.sqlite`](dataset/archive/ads.sqlite) and [`media/`](dataset/media/) | [Ad copy, variant IDs, and links to local images and videos](dataset/sqlite_columns.md#ads-and-ad_assets), including peer ads |
+| [`ads.sqlite`](dataset/ads.sqlite) | Campaign ad IDs, copy, calls to action, and paths to local creative media |
+| [`peer_ads.sqlite`](dataset/peer_ads.sqlite) | Peer ad copy and media paths, with links to the campaigns they can help inform |
+| [`media/`](dataset/media/) | Local images and videos referenced by the ad catalogs |
 | [`booking_revisions.sqlite`](dataset/archive/booking_revisions.sqlite) | Dated assignments that identify which creative variant ran |
 | [`delivery_report.sqlite`](dataset/archive/delivery_report.sqlite) | Historical impressions, clicks, and spend by booking and delivery segment |
 | [`outcome_reports.sqlite`](dataset/archive/outcome_reports.sqlite) | Dated funnel, outcome, and secondary-metric reports, including pending and settled results |
