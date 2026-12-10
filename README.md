@@ -1,79 +1,45 @@
 # HackerRank Orchestrate · December 2026
 
-## Creative Elements Lab
+## Are the Campaigns Working?
 
-Build a system that decides how to spend the remaining budget for an ad campaign. The **agent** looks up the campaign, its ads and their results, then decides what to fund, test or hold. The **simulator** applies the budget and timing rules and returns the supplied test observations. The **evaluator** checks whether the recommendation follows from the evidence.
+Build an agent that recommends which ads to fund, where to run them, and how to split the remaining budget. Evaluate whether its recommendations follow from the evidence and respect the client's limits.
 
-Read the [problem statement](problem_statement.md) for the challenge rules and submission format.
+| Start here | Use it for |
+| --- | --- |
+| [AGENTS.md](AGENTS.md) | Coding-agent instructions and the first checks to run |
+| [Problem statement](problem_statement.md) | The challenge and what to build |
+| [SPEC.md](SPEC.md) | Where to find the inputs, decision rules, and output contract |
+| [RULES.md](RULES.md) | Fair play, AI assistance, and how scoring works |
+| [Worked example](examples/README.md) | One allocation record with comparison evidence and an evaluator verdict |
+| [SUBMISSION.md](SUBMISSION.md) | The transcript, local artifacts, and upload steps |
 
-## Quick Start
-
-Clone the repository and open it at the root.
+## 1. Open the repository
 
 ```bash
 git clone https://github.com/interviewstreet/hackerrank-orchestrate-december26.git
 cd hackerrank-orchestrate-december26
 ```
 
-1. Read the campaign requests and the campaign briefs.
-2. Build your agent, simulator and evaluator. You can put your implementation in `code/` and use any language you can document and reproduce.
-3. Run the campaign cases and the standalone simulator and evaluator exercises supplied in the release pack.
-4. Write `output.csv` at the repository root using the [provided header](dataset/output.csv).
+If you already have the repository, open that checkout. Start your coding assistant at the root so it can read [AGENTS.md](AGENTS.md) or [CLAUDE.md](CLAUDE.md). Start the [development transcript](SUBMISSION.md#development-transcript) with your first AI-assisted development turn.
 
-## Dataset
+## 2. Get oriented before kickoff
 
-All inputs required for the scored run are supplied at kickoff. Campaign briefs and media describe the ads and goals. Performance and test results are synthetic.
+Read a [campaign brief](dataset/campaign_briefs/) and open the [worked CSV](examples/output.csv). See how the example uses the primary metric and secondary limit to make an allocation.
 
-| File or folder | What it contains |
-| --- | --- |
-| [`dataset/marketing_request.csv`](dataset/marketing_request.csv) | The decision to make for each campaign case |
-| [Campaign briefs](dataset/archive/campaign_briefs/) | Campaign goals, audiences, success criteria and budgets |
-| [SQLite archive](dataset/archive/) | Case controls, creative variants, booking revisions, delivery records, outcome reports and media mappings |
-| [Media](dataset/media/) | Local creative files linked from the media mapping |
-| [Simulator](dataset/simulator/) | Test choices, observation receipts and simulator exam scripts |
-| [Evaluation](dataset/evaluation/) | Labeled development examples and blind evaluator inputs |
-| [`dataset/output.csv`](dataset/output.csv) | Header for the submission CSV |
-
-## Output
-
-Your root-level `output.csv` includes the campaign traces and the standalone simulator and evaluator results.
-
-```text
-case_id,run_id,seed,step_no,record_type,action_json,observation_json,hypothesis_json,decision_json,evidence_refs_json,eval_case_id,eval_result_json
-```
-
-Log each campaign tool call as an `AGENT_STEP`. Include at least one `EVAL_RESULT` before the campaign’s single `FINAL_DECISION`. In the simulator exam, report each scripted action, including rejected actions, as a `SIMULATOR_CHECK`. Use JSON `null` for a pending count and numeric `0` for a confirmed zero. [Required output](problem_statement.md#required-output)
-
-## Evaluation
-
-The organizer checks `output.csv` against the supplied evidence and a private grading key. Scoring considers whether the agent uses the right records, makes a supported decision, and responds to new observations. It also checks simulator transitions and evaluator verdicts. Code and transcript review help assess trace consistency without executing participant code.
-
-## Chat Transcript
-
-Use `chat_transcript.md` for a chronological record of AI-assisted development. Include speaker labels, relevant visible tool calls and corrections, and identify any omissions or redactions. If you worked without a development assistant, say so and include a representative interaction with your campaign agent.
-
-## Packaging and Submission
-
-| Item | Description |
-| --- | --- |
-| `code.zip` | Runnable agent, simulator, evaluator and tool code, plus prompts, dependencies and a solution README |
-| `output.csv` | Campaign traces, simulator exam responses and evaluator results |
-| `chat_transcript.md` | The development transcript |
-
-Include one command in your solution README to reproduce the CSV. Describe how the simulator releases observations, how the evaluator reviews proposals, and any model costs or nondeterminism that affect reproducibility.
-
-If your solution and its README are in `code/`, package that folder from the repository root.
-
-**macOS and Linux**
+If you plan to start with Python, run:
 
 ```bash
-zip -r code.zip code -x '*/__pycache__/*' '*/.venv/*' '*/node_modules/*'
+python3 code/main.py
 ```
 
-**Windows PowerShell**
+On Windows, use `py code/main.py` if you use the Python launcher. Before kickoff, the starter exits with a list of missing dataset paths. Once those paths are present, it prompts you to connect your implementation.
 
-```powershell
-Compress-Archive -Path code -DestinationPath code.zip -Force
-```
+## 3. Build one campaign run
 
-Remove API keys and credentials before submitting.
+Once you have the kickoff pack, start with one request from `dataset/marketing_request.csv`. Use the [specification](SPEC.md) to connect the brief, booked creative variants, and performance evidence. Compare eligible ads or propose a test when it would help. Check both client metrics and stay within the request's budget.
+
+Generate one allocation record and record the evaluator's verdict, reason, and relevant steps in `evaluation.md`. The Python files under [`code/`](code/) are starting points. You can use any language you can document and reproduce.
+
+## 4. Run the full pack and submit
+
+Generate `output.csv` at the repository root using the [submission header](dataset/output.csv). Include one record per scored request. Follow the [submission guide](SUBMISSION.md) to package the solution, evaluation report, and transcript.
