@@ -56,7 +56,7 @@ The release pack will give you all case inputs at kickoff, with **50 worked samp
 | [`booking_revisions.sqlite`](dataset/archive/booking_revisions.sqlite) | Dated assignments that identify which creative variant ran |
 | [`delivery_report.sqlite`](dataset/delivery_report.sqlite) | Dated impressions, clicks, interactions, video starts, and spend by ad and case scope |
 | [`outcome_reports.sqlite`](dataset/archive/outcome_reports.sqlite) | Dated funnel, outcome, and secondary-metric reports, including pending and settled results |
-| Comparison evidence | Arm assignments, scope, what changed, costs where applicable, and dated results for the comparisons supplied in those cases |
+| [`ab_tests.sqlite`](dataset/ab_tests.sqlite) | Comparison and arm IDs, assignment methods, what changed, what stayed fixed, and report dates. Join to `delivery_report.sqlite` on `delivery_id` for delivery and spend. |
 | Creative segment evidence | Timestamps and available segment metrics for selected videos, alongside the image or copy details that matter in creative cases |
 | `dataset/evaluation/` | Labeled development examples and standalone agent traces to review |
 

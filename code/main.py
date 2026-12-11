@@ -12,6 +12,7 @@ KICKOFF_FILES = (
     "case_scopes.sqlite",
     "archive/booking_revisions.sqlite",
     "delivery_report.sqlite",
+    "ab_tests.sqlite",
     "archive/outcome_reports.sqlite",
 )
 KICKOFF_DIRECTORIES = ("campaign_briefs", "media", "evaluation")
