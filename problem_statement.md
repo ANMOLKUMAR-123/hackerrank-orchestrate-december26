@@ -50,11 +50,11 @@ The release pack will give you all case inputs at kickoff, with **50 worked samp
 | [Campaign briefs](dataset/campaign_briefs/) | Campaign goal, target audience, qualifying outcome, budget and deadline |
 | [`campaign_controls.sqlite`](dataset/archive/campaign_controls.sqlite) | Remaining case budget, deadline, secondary metric limits and any fulfillment or ad spend limits |
 | [`creative_versions.sqlite`](dataset/archive/creative_versions.sqlite) | Variant IDs, format, copy, offer, call to action and any media reference |
-| [`ads.sqlite`](dataset/ads.sqlite) | Campaign ad IDs, copy, calls to action, and paths to local creative media |
-| [`peer_ads.sqlite`](dataset/peer_ads.sqlite) | Peer ad copy and media paths, with links to the campaigns they can help inform |
-| [`media/`](dataset/media/) | Local images and videos referenced by the ad catalogs |
+| [`ads.sqlite`](dataset/ads.sqlite) | Campaign and peer ads, including copy, calls to action, and paths to local creative media |
+| [`case_scopes.sqlite`](dataset/case_scopes.sqlite) | Delivery segments by case, including eligibility and maximum spend |
+| [`media/`](dataset/media/) | Local images and videos referenced by the ad catalog |
 | [`booking_revisions.sqlite`](dataset/archive/booking_revisions.sqlite) | Dated assignments that identify which creative variant ran |
-| [`delivery_report.sqlite`](dataset/archive/delivery_report.sqlite) | Historical impressions, clicks, and spend by booking and delivery segment |
+| [`delivery_report.sqlite`](dataset/delivery_report.sqlite) | Dated impressions, clicks, interactions, video starts, and spend by ad and case scope |
 | [`outcome_reports.sqlite`](dataset/archive/outcome_reports.sqlite) | Dated funnel, outcome, and secondary-metric reports, including pending and settled results |
 | Comparison evidence | Arm assignments, scope, what changed, costs where applicable, and dated results for the comparisons supplied in those cases |
 | Creative segment evidence | Timestamps and available segment metrics for selected videos, alongside the image or copy details that matter in creative cases |

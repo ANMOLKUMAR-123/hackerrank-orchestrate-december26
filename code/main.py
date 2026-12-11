@@ -9,9 +9,9 @@ KICKOFF_FILES = (
     "archive/campaign_controls.sqlite",
     "archive/creative_versions.sqlite",
     "ads.sqlite",
-    "peer_ads.sqlite",
+    "case_scopes.sqlite",
     "archive/booking_revisions.sqlite",
-    "archive/delivery_report.sqlite",
+    "delivery_report.sqlite",
     "archive/outcome_reports.sqlite",
 )
 KICKOFF_DIRECTORIES = ("campaign_briefs", "media", "evaluation")
