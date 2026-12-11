@@ -9,7 +9,6 @@ Build an agent that recommends which ads to fund, where to run them, and how to 
 | [AGENTS.md](AGENTS.md) | Coding-agent instructions and the first checks to run |
 | [Problem statement](problem_statement.md) | The challenge and what to build |
 | [SPEC.md](SPEC.md) | Where to find the inputs, decision rules, and output contract |
-| [RULES.md](RULES.md) | Fair play, AI assistance, and how scoring works |
 | [Worked example](examples/README.md) | One allocation record with comparison evidence and an evaluator verdict |
 | [SUBMISSION.md](SUBMISSION.md) | The transcript, local artifacts, and upload steps |
 
@@ -20,7 +19,7 @@ git clone https://github.com/interviewstreet/hackerrank-orchestrate-december26.g
 cd hackerrank-orchestrate-december26
 ```
 
-If you already have the repository, open that checkout. Start your coding assistant at the root so it can read [AGENTS.md](AGENTS.md) or [CLAUDE.md](CLAUDE.md). Start the [development transcript](SUBMISSION.md#development-transcript) with your first AI-assisted development turn.
+If you already have the repository, open that checkout. Start your coding assistant at the root so it can read [AGENTS.md](AGENTS.md). Start the [development transcript](SUBMISSION.md#development-transcript) with your first AI-assisted development turn.
 
 ## 2. Get oriented before kickoff
 
