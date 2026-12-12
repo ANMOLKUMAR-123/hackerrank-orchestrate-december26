@@ -10,4 +10,4 @@ The [problem statement](problem_statement.md) defines the current contract for *
 | Write one allocation record per request | [Output columns](problem_statement.md#required-output), the [CSV header](dataset/output.csv), and the [JSON field guide](dataset/output_json.md) |
 | Record evaluator verdicts and package the run | [Submission guide](SUBMISSION.md#code-zip) |
 
-The [worked example](examples/README.md) shows how those pieces fit together for one unscored case.
+Use the [sample requests](dataset/sample_marketing_requests.csv) and [worked plans](dataset/sample_output.csv) to see how the output is structured.
