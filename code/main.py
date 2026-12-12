@@ -5,17 +5,17 @@ from pathlib import Path
 
 DATASET = Path(__file__).resolve().parents[1] / "dataset"
 KICKOFF_FILES = (
-    "marketing_request.csv",
-    "archive/campaign_controls.sqlite",
-    "archive/creative_versions.sqlite",
+    "marketing_requests.csv",
     "ads.sqlite",
     "case_scopes.sqlite",
-    "archive/booking_revisions.sqlite",
     "delivery_report.sqlite",
+    "outcome_reports.sqlite",
+    "secondary_reports.sqlite",
+    "ad_limits.sqlite",
     "ab_tests.sqlite",
-    "archive/outcome_reports.sqlite",
+    "video_segment_metrics.sqlite",
 )
-KICKOFF_DIRECTORIES = ("campaign_briefs", "media", "evaluation")
+KICKOFF_DIRECTORIES = ("campaign_briefs", "media")
 
 
 def main() -> None:
