@@ -8,7 +8,7 @@ Across 30 client campaigns, decide which ads to fund, where to run them, and how
 
 Inspect the copy, image, or video when it could change your recommendation. Use completed A/B comparisons to explain what the evidence supports, or propose a future test when the client needs more evidence.
 
-Read [`problem_statement.md`](./problem_statement.md) for the complete challenge contract. The [technical reference](SPEC.md) links to the dataset and output guides.
+Read [`problem_statement.md`](./problem_statement.md) for the complete challenge contract.
 
 ---
 
